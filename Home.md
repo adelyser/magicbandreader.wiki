@@ -26,5 +26,5 @@ Welcome to the magicbandreader wiki!
 * TXD: Pin 8 on the header (GPIO 14)
 * RXD: Pin 10 on the header (GPIO 15)
 ### PWM Audio (RPI Zero/ZeroW)
-* Audio GND: Pin 12 on the header (GPIO 18)
-* Audio SIG: Pin 33 on the header (GPIO 13)
+* Audio Left: Pin 12 on the header (GPIO 18)
+* Audio Right: Pin 33 on the header (GPIO 13)
